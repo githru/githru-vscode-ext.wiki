@@ -79,10 +79,57 @@
 
 ## 02 Feature
 
-1. Global Temporal Filter
-2. Vertical Cluster List
-3. Statistics
-4. Detail
+<details>
+<summary>1. Temporal Filter</summary>
+
+![1](https://user-images.githubusercontent.com/70205497/185013647-ae80c4a0-b957-4541-b0fe-99c2e8aa6a4a.jpeg)
+
+시간에 따라 
+- commit 수 
+- cloc(count line of code 코드 라인 변경 수)
+에 대한 icicle 차트 2개를 나타냅니다.
+
+구간을 선택해주면 Vertical Cluster List와 Statistics 데이터에 반영됩니다.
+
+
+</details>
+
+<details>
+<summary>2. Vertical Cluster List</summary>
+
+![2](https://user-images.githubusercontent.com/70205497/185014817-ec1610d0-8095-49ff-802c-b137c62ac475.jpeg)
+
+왼쪽의 Graph (CSM) 와 우측의 details가 존재합니다.
+지정된 height을 기준으로 scroll 기능이 존재합니다.
+
+graph는 커밋과 클러스터 두가지 버전으로 존재하며
+detail에는 커밋 작성자와 제목이 들어갑니다.
+
+detail을 클릭하면 statistics 내용에 반영됩니다.
+detail을 클릭하면 아래 Detail에 반영됩니다.
+
+
+</details>
+
+<details>
+<summary>3. Statistics</summary>
+
+![3](https://user-images.githubusercontent.com/70205497/185014845-43934cae-6e8a-46d9-a44b-e000a4657566.jpeg)
+
+Temporal Filter에 지정된 구간에 존재하는 데이터를 기준으로 통계자료를 나타냅니다.
+또한,
+Vertical Cluster List의 detail을 클릭하면 해당 commit의 통계자료를 나타냅니다.
+
+</details>
+
+<details>
+<summary>4. Detail</summary>
+
+![4](https://user-images.githubusercontent.com/70205497/185014909-496ab04a-2cfd-4bb6-9570-6f630f89e170.jpeg)
+
+pr정보, commit 정보 등 내용이 들어갑니다.
+
+</details>
 
 <br/>
 
