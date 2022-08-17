@@ -82,7 +82,8 @@
 <details>
 <summary>1. Temporal Filter</summary>
 
-![1](https://user-images.githubusercontent.com/70205497/185013647-ae80c4a0-b957-4541-b0fe-99c2e8aa6a4a.jpeg)
+<img src="https://user-images.githubusercontent.com/70205497/185013647-ae80c4a0-b957-4541-b0fe-99c2e8aa6a4a.jpeg" 
+ width="300" height="300" />
 
 시간에 따라 
 - commit 수 
@@ -97,7 +98,8 @@
 <details>
 <summary>2. Vertical Cluster List</summary>
 
-![2](https://user-images.githubusercontent.com/70205497/185014817-ec1610d0-8095-49ff-802c-b137c62ac475.jpeg)
+<img src="https://user-images.githubusercontent.com/70205497/185014817-ec1610d0-8095-49ff-802c-b137c62ac475.jpeg" 
+ width="300" height="300" />
 
 왼쪽의 Graph (CSM) 와 우측의 details가 존재합니다.
 지정된 height을 기준으로 scroll 기능이 존재합니다.
@@ -114,7 +116,8 @@ detail을 클릭하면 아래 Detail에 반영됩니다.
 <details>
 <summary>3. Statistics</summary>
 
-![3](https://user-images.githubusercontent.com/70205497/185014845-43934cae-6e8a-46d9-a44b-e000a4657566.jpeg)
+<img src="https://user-images.githubusercontent.com/70205497/185014845-43934cae-6e8a-46d9-a44b-e000a4657566.jpeg" 
+ width="300" height="300" />
 
 Temporal Filter에 지정된 구간에 존재하는 데이터를 기준으로 통계자료를 나타냅니다.
 또한,
@@ -125,7 +128,8 @@ Vertical Cluster List의 detail을 클릭하면 해당 commit의 통계자료를
 <details>
 <summary>4. Detail</summary>
 
-![4](https://user-images.githubusercontent.com/70205497/185014909-496ab04a-2cfd-4bb6-9570-6f630f89e170.jpeg)
+<img src="https://user-images.githubusercontent.com/70205497/185014909-496ab04a-2cfd-4bb6-9570-6f630f89e170.jpeg" 
+ width="300" height="300" />
 
 pr정보, commit 정보 등 내용이 들어갑니다.
 
