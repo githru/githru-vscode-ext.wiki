@@ -22,7 +22,6 @@ Git 메타데이터는 각 커밋의 집합이다. 커밋은 부모 커밋과 �
 
 - Root 노드는 여러개일 수 있다 (orphan branch)
 - 하나의 노드가 여러 개의 parent를 가질 수 있다 (merge commit)
-- 그래프의 방향은 parent -> child를 향한다
 
 #### 한계
 
