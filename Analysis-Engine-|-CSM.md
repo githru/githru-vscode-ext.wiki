@@ -176,5 +176,6 @@ regex를 사용하는 이유는 `#35`와 같은 PR로 구성되어 있는 커밋
 
 개발 단계에서 확인이 필요한 사항
 - message가 어떤 Type인지 (Array | Object)일 가능성 높음
+- slice(1)을 하는 행위
 - axios call의 response Type
 - 현재 python코드에서 exception처리되어 있는 부분을 핸들링하기
