@@ -1,11 +1,18 @@
-# git log
+<details>
+<summary>git log</summary>
+</details>
 
-# DAG
+<details>
+<summary>DAG</summary>
+</details>
 
-# STEM
+<details>
+<summary>STEM</summary>
+</details>
 
 
-# CSM
+<details>
+<summary>CSM</summary>
 
 ## CSM (Context-preserving Squash Merge)
 - 필요한 이유
@@ -188,3 +195,6 @@ regex를 사용하는 이유는 `#35`와 같은 PR로 구성되어 있는 커밋
 - slice(1)을 하는 행위
 - axios call의 response Type
 - 현재 python코드에서 exception처리되어 있는 부분을 핸들링하기
+
+
+</details>
