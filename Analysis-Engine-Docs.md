@@ -6,6 +6,7 @@
 
 <details>
 <summary>DAG</summary>
+
 ## DAG (Directed Acyclic Graph)
 
 - 순환이 없는 무한 유향 그래프 [wikipedia](https://ko.wikipedia.org/wiki/%EC%9C%A0%ED%96%A5_%EB%B9%84%EC%88%9C%ED%99%98_%EA%B7%B8%EB%9E%98%ED%94%84)
