@@ -1,3 +1,12 @@
+# git log
+
+# DAG
+
+# STEM
+
+
+# CSM
+
 ## CSM (Context-preserving Squash Merge)
 - 필요한 이유
   - DAG의 병합 커밋에서 부모로 돌아가는 것을 추적하는 것은 힘듬
