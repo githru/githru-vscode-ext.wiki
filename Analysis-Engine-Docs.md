@@ -317,5 +317,6 @@ regex를 사용하는 이유는 `#35`와 같은 PR로 구성되어 있는 커밋
 - axios call의 response Type
 - 현재 python코드에서 exception처리되어 있는 부분을 핸들링하기
 
-
+Squash Merge
+- https://github.com/githru/githru/blob/master/frontend/src/components/analyzer/GitAnalyzer.js#L91
 </details>
