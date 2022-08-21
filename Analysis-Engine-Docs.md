@@ -143,19 +143,19 @@ function buildContextAbstractionGraph(commits, headId) {
 >   
 > Git 리포지토리의 DAG에서 위쪽 직선은 일반적으로 마스터 브랜치를 나타냅니다.  
 > 그러나 압도적인 수의 브랜치와 이들 사이의 연결된 링크는 마스터 브랜치의 커밋에 대해서도 변경 출처를 추적하는 데 방해가 될 수 있습니다.  
-> 이 문제를 완화하기 위해 Githru는 DAG의 가지 사이에 연결된 링크를 제거하여 줄기 그룹을 형성합니다.  
+> 이 문제를 완화하기 위해, Githru는 DAG의 브랜치 사이에 연결된 링크를 제거하여 STEM 그룹을 형성합니다.  
 
 > A stem is a list of ancestor nodes for a specific commit that includes only one of the parents when there are multiple preceding nodes.  
-> STEM 은 선행 노드가 여러 개 있을 때 상위 노드 중 하나만 포함하는 특정 커밋의 상위 노드 목록입니다.  
+> **STEM 은 선행 노드가 여러 개 있을 때 상위 노드 중 하나만 포함하는 특정 커밋의 상위 노드 목록입니다.**  
 >   
 > It is similar to the first-parent option of the git log command, which removes other parent nodes from a branch.  
 > (분기에서 다른 부모 노드를 제거하는) git log 명령의 first-parent 옵션과 유사합니다.  
 >   
 > However, git log focuses only on a single branch while neglecting pruned nodes and their parents.  
-> 그러나 git log는 가지치기된 노드와 그 부모를 무시하고 단일 브랜치에만 초점을 맞춥니다.   
+> 그러나 git log는 가지치기(pruned)된 노드와 그 부모를 무시하고 단일 브랜치에만 초점을 맞춥니다.   
 >   
 > Conversely, Githru applies the approach to every branch to provide an overview of the overall history of development.  
-> 반대로 Githru는 모든 브랜치에 접근 방식을 적용하여 전체 개발 히스토리에 대한 개요를 제공합니다.  
+> 그에 비해 Githru는 모든 브랜치에 접근 방식을 적용하여 전체 개발 히스토리에 대한 개요를 제공합니다.  
 
 
 ### STEM 생성
@@ -175,7 +175,7 @@ function buildContextAbstractionGraph(commits, headId) {
 > 따라서 우리는 개발의 메인라인에서 이벤트의 순서를 유지하기 위해 마스터 브랜치에서 프로세스를 시작합니다.  
 > 나머지 브랜치는 각각 첫 번째 상위 커밋만 유지되도록 정리됩니다.  
 > 그런 다음 시각적 복잡성을 줄이기 위해, 인접한 STEM에서 첫 번째 부모가 아닌 노드에 대한 링크를 제거합니다.  
-> 결국 모든 줄기에 대해 하나의 경로만 남게 됩니다.  
+> 결국 모든 브랜치에 대해 하나의 경로만 남게 됩니다.  
 > 단순한 토폴로지와 감소된 엣지 수로 인해, 결과는 브랜치에 대한 간략한 개요를 제공하고, 여러 부모에 대한 역추적 없이 간단한 순회를 가능하게 합니다.  
 
 > The downside of converting to a stem structure is leaving extra implicit stems that have no branch information, as shown in Fig. 4b.  
@@ -205,16 +205,16 @@ DAG(stemA)    ←   DAG(stemA)    ←   DAG(stemA)  <<< start!
 
 ### 구현 아이디어
 - input : DAG
-- output : DAG (with STEM )
+- output : DAG (with STEM)
 
 1. 리프노드를 찾는다
-  - ~~top-down DAG 일경우, 최초커밋 or 고아커밋 (n개가 될수있음)~~
-  - bottom-up DAG 일경우, 마지막커밋 (n개가 될수있음)
+    - ~~top-down DAG 일경우, 최초커밋 or 고아커밋 (n개가 될수있음)~~
+    - bottom-up DAG 일경우, 마지막커밋 (n개가 될수있음)
 
 2. 노드의 parent 를 찾는다
-  - parent 1개 : 일반커밋. parent[0] 으로 넘어감 (마킹)
-  - parent 2개 : 머지커밋. parent[0] 으로 넘어감 (마킹) + parent[1] 으로 넘어감 (재귀호출)
-  - parent 0개 : 마지막커밋. 종료
+    - parent 1개 : 일반커밋. parent[0] 으로 넘어감 (마킹)
+    - parent 2개 : 머지커밋. parent[0] 으로 넘어감 (마킹) + parent[1] 으로 넘어감 (재귀호출)
+    - parent 0개 : 마지막커밋. 종료
 
 3. 순회한 노드의 parent 가 0 일때까지 2) 를 반복한다
 
