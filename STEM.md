@@ -90,7 +90,7 @@ DAG(stemA)    ←   DAG(stemA)    ←   DAG(stemA)  <<< start!
 
 ### code reference
 
-- [DAG 섹션](#dag-directed-acyclic-graph) 내 "기존 코드 분석 - STEM" 부분 참조 
+- [DAG 섹션](https://github.com/githru/githru-vscode-ext/wiki/DAG) 내 "기존 코드 분석 - STEM" 부분 참조 
 
 - https://github.com/githru/githru/blob/master/frontend/src/components/analyzer/GitAnalyzer.js#L244-L288
 
