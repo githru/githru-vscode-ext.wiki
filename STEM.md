@@ -3,6 +3,10 @@
 
 ### STEM 정의
 
+- 상위 노드 중 하나만 포함하는 특정 커밋의 상위 노드 목록
+- 단일 브랜치에만 소속되어 있는 노드들의 집합
+
+
 (출처 : https://ieeexplore.ieee.org/document/9222261#sec5a1)
 
 > The top straight line in the DAG of a Git repository generally represents the master branch (Fig. 4a).  
