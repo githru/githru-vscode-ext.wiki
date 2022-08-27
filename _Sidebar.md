@@ -10,7 +10,7 @@
 - [CSM](https://github.com/githru/githru-vscode-ext/wiki/CSM)
 
 ### 회의록
-- [22.08.27]()
+- [22.08.27](https://github.com/githru/githru-vscode-ext/wiki/22.08.27)
 
 ## View
 - [220816 Meeting Note](https://github.com/githru/githru-vscode-ext/wiki/View-%7C-220816-Meeting-Note)
