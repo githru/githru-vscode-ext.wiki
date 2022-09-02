@@ -1,7 +1,7 @@
 ## [Home](https://github.com/githru/githru-vscode-ext/wiki)
 
 
-## Analysis Engine
+## ⚙️ Analysis Engine
 
 ### overview
 - [git log](https://github.com/githru/githru-vscode-ext/wiki/git-log)
@@ -12,7 +12,7 @@
 ### 회의록
 - [220827 Meeting Note](https://github.com/githru/githru-vscode-ext/wiki/22.08.27)
 
-## View
+## ✨ View
 - [TemporalFilter](https://github.com/githru/githru-vscode-ext/wiki/TemporalFilter)
 - [Vertical Cluster List](https://github.com/githru/githru-vscode-ext/wiki/Vertical-Cluster-List)
 - [Statistics](https://github.com/githru/githru-vscode-ext/wiki/Statistics)
