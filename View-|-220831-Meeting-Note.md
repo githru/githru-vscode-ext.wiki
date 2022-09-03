@@ -128,6 +128,7 @@ engine팀에 요청할 데이터 형식 맞추기
 <br/>
 
 ## 04 회의 사진
+<img src="https://user-images.githubusercontent.com/81841082/188252014-7e38f02d-67de-41b2-a435-e888acdfa269.png" width="40%"/>
 
 <br/>
 
