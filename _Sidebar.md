@@ -11,6 +11,7 @@
 
 ### 회의록
 - [220827 Meeting Note](https://github.com/githru/githru-vscode-ext/wiki/22.08.27)
+- [220903 Meeting Note](https://github.com/githru/githru-vscode-ext/wiki/220903-Meeting-Note)
 
 
 ## ✨ View
