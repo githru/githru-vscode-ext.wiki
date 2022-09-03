@@ -13,7 +13,6 @@
 - [220827 Meeting Note](https://github.com/githru/githru-vscode-ext/wiki/22.08.27)
 - [220903 Meeting Note](https://github.com/githru/githru-vscode-ext/wiki/220903-Meeting-Note)
 
-
 ## ✨ View
 
 ### overview
@@ -27,6 +26,8 @@
 - [220818 Meeting Note](https://github.com/githru/githru-vscode-ext/wiki/View-%7C-220818-Meeting-Note)
 - [220831 Meeting Note](https://github.com/githru/githru-vscode-ext/wiki/View-%7C-220831-Meeting-Note)
 
+### code convention
+- [code convention]()
 
 ## 💻 VsCode
 ### overview
