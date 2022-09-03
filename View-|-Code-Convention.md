@@ -1,2 +1,2 @@
 ## Interface vs Type
-prop의 경우 Type alias를 사용하고, 이외의 경우에 Interface를 사용합니다.
+- type으로 통일하여 작성, 이후 확장 가능성이 있다면 interface로 변경
