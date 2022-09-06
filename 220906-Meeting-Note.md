@@ -14,3 +14,4 @@
 
 - type 모으기
 - index.ts 작업, conrtoller 역할을 하기 위한 준비
+- CSM 작업 이후 view에서 사용할 수 있도록 `SampleClusterNodeList.json` 에 맞추는 작업 진행
