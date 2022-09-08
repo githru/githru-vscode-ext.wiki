@@ -26,6 +26,7 @@
 - [220816 Meeting Note](https://github.com/githru/githru-vscode-ext/wiki/View-%7C-220816-Meeting-Note)
 - [220818 Meeting Note](https://github.com/githru/githru-vscode-ext/wiki/View-%7C-220818-Meeting-Note)
 - [220831 Meeting Note](https://github.com/githru/githru-vscode-ext/wiki/View-%7C-220831-Meeting-Note)
+- [220907 Meeting Note](https://github.com/githru/githru-vscode-ext/wiki/View-%7C-220907-Meeting-Note)
 
 ### convention
 - [code convention](https://github.com/githru/githru-vscode-ext/wiki/View-%7C-Code-Convention)
