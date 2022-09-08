@@ -67,5 +67,5 @@ convention과 관련한 논의(convention 영역이 아닐수도 있음)가 필�
 - 컴포넌트 병합과 관련해 전체적인 레이아웃을 잡는 것은 기한님께서 진행하실 예정
 - (바울님 질문에 대한 답) 현재 사용하고 있는 데이터에서 implict branch, seq, isMergeCommit 프로퍼티는 아무도 사용하지 않음. taskId만 사용중.
 
-## 회의 사진
+## 너무 아름다운다운다운다운 View
 ![](https://i.imgur.com/W0HZGp6.jpg)
