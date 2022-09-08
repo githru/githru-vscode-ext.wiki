@@ -6,10 +6,10 @@
 
 ## 의견 나누고 싶은 부분
 1. 컬러 통일 관련
- - 임시적으로 결정된 컬러 코드
-   - body background-color : grey900
-   - main theme color : #0077aa
-   - sub color : blue-light-A700, blue-light-A200 이외에 사용하는 경우 파란색 계열로 통일되도록
+임시적으로 결정된 컬러 코드는 다음과 같습니다.
+ - body background-color : grey900
+ - main theme color : #0077aa
+ - sub color : blue-light-A700, blue-light-A200 이외에 사용하는 경우 파란색 계열로 통일되도록
 2. convention 관련
 3. Detail Component 위치
 4. PR 후 merge 시점
