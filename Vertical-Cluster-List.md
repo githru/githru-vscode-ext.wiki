@@ -1,46 +1,73 @@
 # Description
-<img width="348" alt="image" src="https://user-images.githubusercontent.com/41473964/186888404-8672bb1f-c324-4b1b-8432-86d392d1cff6.png">
+<img width="800" alt="스크린샷 2022-09-14 오전 3 30 42" src="https://user-images.githubusercontent.com/41473964/189982344-29fe43c3-10e5-4f2a-b858-d471135d8b09.png">
 
-위 그림에서는 Graph와 details라고 적힌 부분입니다.
-그러나 Detail 컴포넌트와 구별하기 위하여 이하 Summary로 언급하겠습니다.
+위 이미지에서 빨간 사각형 영역 안 부분입니다.
+
 왼쪽 Graph와 오른쪽 Summary가 존재합니다.
-지정된 height을 기준으로 scroll할 수 있습니다.
+
+Graph나 Summary를 클릭하면 아래에 Detail 컴포넌트가 보이고 Statistics 컴포넌트 역시 여기서 선택된 cluster의 데이터 통계를 보여줍니다.
+
+Graph와 Summary의 자세한 설명은 아래에서 계속됩니다.
 
 ## Collapsable Graph
 @vgihan 님
 
-![image](https://user-images.githubusercontent.com/41473964/186885097-f3d98616-1b47-445b-9dc2-0192fb482364.png)
-위 이미지를 수직으로 변형하여 적용합니다.
+<img src="https://user-images.githubusercontent.com/41473964/189983130-184ac0c0-a5e3-4b9d-b08a-d35003c5afea.gif" height="300" alt="ezgif com-gif-maker(3)"/>
+
+Cluster 내의 commit 갯수 만큼 width를 넓히는 방식을 차용하였고, 노드별로 연결된 느낌을 주기 위해 선으로 연결하였습니다.
+
+### Using Type
+```ts
+import type { BaseType, Selection } from "d3";
+
+import type { ClusterNode } from "types";
+
+export type ClusterGraphElement = {
+  cluster: ClusterNode;
+  clusterSize: number;
+  selected: number;
+};
+
+export type SVGElementSelection<T extends BaseType> = Selection<
+  T | BaseType,
+  ClusterGraphElement,
+  SVGSVGElement | null,
+  unknown
+>;
+```
 
 ## Profile & Summary
 @jejecrunch 님
 
-![image](https://user-images.githubusercontent.com/41473964/186888926-bc4c1730-b528-481a-8d2e-4abf962ed05a.png)
+<img src="https://user-images.githubusercontent.com/41473964/189984406-eff5c5ea-2274-4324-b568-e4bef9d855e1.gif" width="500" alt="ezgif com-gif-maker (4)"/>
 
 commit author의 이름과 클러스터 맨 마지막의 commit message가 보여집니다.
-이때 commit author의 경우 cluster별로 가공하고 있으며, 보여지는 것은 4~5개 정도로 진행할 예정입니다.
-여기서 한 개의 summary를 누르면 해당 내용의 index 데이터가 Detail 컴포넌트와 Statistics 컴포넌트에 전달됩니다.
 
-# Usage Type
+cluster 안에 commit이 1개면 + n more을 출력하지 않으며, 2개 이상의 경우는 + n more을 출력합니다.
 
+이때 commit author의 경우 cluster별로 가공하고 있으며, 중복되지 않습니다.
+
+또 commit author의 background-color는 현재 15가지이며 이에 대한 방안은 프로필 이미지로 생각하고 있습니다.
+
+### Using Type
 ```ts
+export type Keyword = {
+  keyword: string;
+  count: number;
+};
 
-interface Info {
-  ids: Array<Array<string>>;
-  names: Array<Array<string>>;
-  messages: Array<string>;
-  lengths: Array<number>;
-  graphHeights: Array<number>;
+export type Content = {
+  message: string;
+  count: number;
+};
+
+export type Summary = {
+  authorNames: Array<Array<string>>;
+  content: Content;
+};
+
+export type Cluster = {
+  clusterId: number;
+  summary: Summary;
 };
 ```
-
-@jejecrunch
-* ids : commit의 id를 모아둔 배열
-* names : commit author를 cluster별로 모아둔 배열
-* messages : commit message를 모아둔 배열
-
-@vgihan
-* lengths : cluster별로 commit의 갯수를 모아둔 배열
-* graphHeights : commit의 갯수에 따른 height을 미리 넣어둔 배열
-
-위와 같이 interface를 결정했습니다.
