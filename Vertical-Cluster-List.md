@@ -14,7 +14,12 @@ Graph와 Summary의 자세한 설명은 아래에서 계속됩니다.
 
 <img src="https://user-images.githubusercontent.com/41473964/189983130-184ac0c0-a5e3-4b9d-b08a-d35003c5afea.gif" height="300" alt="ezgif com-gif-maker(3)"/>
 
-Cluster 내의 commit 갯수 만큼 width를 넓히는 방식을 차용하였고, 노드별로 연결된 느낌을 주기 위해 선으로 연결하였습니다.
+- 각 Cluster Size의 시각화를 담당하는 부분입니다.
+- Cluster는 여러 개의 Commit을 포함하고, 포함된 Commit의 개수로 `Cluster Size`가 결정됩니다.
+- 하나의 Cluster를 나타내는 box는 내부에 채워진 cell의 크기로써 `Cluster Size`를 표현합니다.
+- max 값은 10으로써, Cluster Size가 `10` 이상이면 box를 모두 채웁니다.
+- 연속된 Cluster가 연결된 느낌을 주기 위해 link line을 추가했고, 마지막 element는 link가 존재하지 않습니다.
+- 클릭하여 Detail 컴포넌트가 펼쳐지면 link가 늘어나며 Detail을 보여줍니다.
 
 ### Using Type
 ```ts
