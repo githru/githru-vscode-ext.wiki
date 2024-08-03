@@ -9,6 +9,9 @@
 
 (출처 : https://ieeexplore.ieee.org/document/9222261#sec5a1)
 
+<details>
+  <summary>참고내용</summary>
+
 > The top straight line in the DAG of a Git repository generally represents the master branch (Fig. 4a).  
 > However, an overwhelming number of branches and the connected links between them could hinder tracking down the origin of changes even for commits in the master branch.  
 > To alleviate this problem, Githru removes the connected links between the branches in a DAG to form a group of stems.  
@@ -28,12 +31,15 @@
 >   
 > Conversely, Githru applies the approach to every branch to provide an overview of the overall history of development.  
 > 그에 비해 Githru는 모든 브랜치에 접근 방식을 적용하여 전체 개발 히스토리에 대한 개요를 제공합니다.  
-
+</details>
 
 ### STEM 생성
 
 ![image](https://user-images.githubusercontent.com/8488507/185793919-5f1ef170-ec95-411f-a663-25e94e8a41ce.png)
 
+<details>
+  <summary>참고내용</summary>
+  
 > The process starts with building the main stem from the master branch, into which commits finally merge.  
 > Pruning a branch could affect the topology of other branches that exclusively occupy common ancestor nodes.  
 > Thus, we begin the process from the master branch to preserve the order of events in the mainline of development.  
@@ -58,8 +64,8 @@
 > STEM 구조로 변환할 때의 단점은 브랜치 정보가 없는(implicit) 브랜치가 남는다는 것입니다.  
 > 또한 이 프로세스는 병합 정보를 보유하는 브랜치 간의 링크를 제거합니다.  
 > 그러나 개발 이력의 맥락을 이해하는 경우, 요구사항 분석 전문가들은 브랜치 간의 기본 연결보다 병합된 커밋의 내용을 찾는데 관심이 있음을 확인했습니다.  
-> 우리는 다음 섹션에서 설명하는 CSM(Context-Preserving Squash Merge)를 통해 이러한 단점을 해결합니다.  
-
+> 우리는 다음 섹션에서 설명하는 CSM(Context-Preserving Squash Merge)를 통해 이러한 단점을 해결합니다. 
+</details>
 
 
 ### STEM 생성 프로세스
@@ -67,6 +73,9 @@
 - master/main 브랜치의 마지막 커밋부터 시작해서 첫번째 상위커밋만 따라 올라간다
 - 순회한 모든 커밋을 동일 STEM 으로 묶는다
 - 나머지 브랜치에서도 반복한다 (implicit 브랜치 포함)
+- https://github.com/githru/githru-vscode-ext/issues/172
+
+![image](https://github.com/user-attachments/assets/31511521-719b-4647-92cb-57f008c8d2b3)
 
 
 ```
